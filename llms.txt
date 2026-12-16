@@ -1,0 +1,61 @@
+# AKIB – Bachelor Angewandte Künstliche Intelligenz an der Hochschule Heilbronn (HHN)
+
+> Kompakte, quellenbasierte Übersicht zum B.Sc.-Studiengang Angewandte Künstliche Intelligenz (AKIB) an der Hochschule Heilbronn: Module, ECTS, Prüfungsarten, Semesterplan, Anwendungsprofile, Studiengangverantwortlicher und Sprecher-Termine des Semesters. Die vollständige Seite: https://smlfg.github.io/akib-hhn-uebersicht/
+
+## Kernfakten
+
+- Studiengang: Angewandte Künstliche Intelligenz (AKIB), Bachelor of Science (B.Sc.)
+- Hochschule: Hochschule Heilbronn (HHN), Fakultät Informatik
+- Studiengangverantwortlicher (Modulhandbuch, Stand 09.03.2026): Prof. Dr. Alexander Windberger
+- Regelstudienzeit: 7 Semester (Grundstudium Semester 1–2, Hauptstudium Semester 3–7)
+- Gesamt-Workload laut Modulhandbuch: 6.300 Stunden, entsprechend etwa 210 ECTS (30 ECTS pro Semester; 1 ECTS ≈ 30 h Arbeitsaufwand)
+- Säulen des Studiengangs: Mathematik/Methoden, Softwareentwicklung, Informatik, KI-Kerninhalte, Gesellschaft, Anwendung
+
+## Semester 1 (Wintersemester, 30 ECTS)
+
+- AKIB1 Mathematik (174021, 5 ECTS, LK 90, Prof. Dr. Priska Jahnke)
+- AKIB2 Grundlagen KI-Programmierung (174041, 5 ECTS, LA, Pascal Graf)
+- AKIB3 Grundlagen Informatik (174061, 5 ECTS, LKBK 60, Prof. Dr. Detlef Stern)
+- AKIB4 KI-Einführung (174081, 5 ECTS, LA, Prof. Dr. Markus Graf)
+- AKIB5 Arbeitstechniken (174101, 2,5 ECTS) und Projektmanagement (174102, 2,5 ECTS) (PA, Prof. Dr. Alexandra Reichenbach)
+- AKIB6 Grundlagen BWL (174121, 5 ECTS, LK 90, Prof. Dr. Michael Ruf)
+
+## Semester 2 (Sommersemester, 30 ECTS)
+
+- AKIB7 Stochastik (174141, LK 90, Prof. Dr. Priska Jahnke)
+- AKIB8 Weiterführende KI-Programmierung (174161, LKBK 60, Prof. Dr. Javier Villalba-Diez)
+- AKIB9 Algorithmen und Datenstrukturen (174181, LK 90, Prof. Dr. Alexander Windberger)
+- AKIB10 Grundlagen der Künstlichen Intelligenz (174201, LA, Prof. Dr. Javier Villalba-Diez)
+- AKIB11 Recht in der IT (174221, 2,5 ECTS) und IT-Sicherheit (174222, 2,5 ECTS) (PK, Prof. Dr. Sabine Boos)
+- AKIB12 Grundlagen der Technik (174241, LK 90, Prof. Dr. Juliane König-Birk)
+
+## Semester 3–7 (Hauptstudium)
+
+- Semester 3: AKIB13 Applied Data Science, AKIB14 Softwaretechnik, AKIB15 Datenbanksysteme, AKIB16 Maschinelles Lernen, AKIB17 Ethik und Nachhaltigkeit der KI, Anwendungsprofil Teil 1
+- Semester 4: AKIB18 Mathematische Methoden der KI, AKIB19 Software-Entwicklungsprojekt, AKIB20 IT-Architekturen für KI-Systeme, AKIB21 Deep Learning, AKIB22 Computer Vision, Anwendungsprofil Teil 1
+- Semester 5: Praktisches Studiensemester (30 ECTS: Praxisphase 26 ECTS + Kolloquium 4 ECTS, Prof. Dr. Beatrice Becker)
+- Semester 6: AKIB23 KI-Anwendungsprojekt & Journal Club (10 ECTS), AKIB24 KI in der Gesellschaft, AKIB25 Natural Language Processing, Wahlpflichtfach, Anwendungsprofil Teil 2
+- Semester 7: Bachelor-Thesis und Kolloquium (20 ECTS: Thesis 12 + Kolloquium 3 + Studium Generale 5), Wahlpflichtfach, Anwendungsprofil Teil 2
+
+## Anwendungsprofile
+
+Vertiefung in einem Anwendungsgebiet der KI. Profile laut Modulhandbuch: AU Automotive, BW Betriebswirtschaft, GE Gesundheit, LO Logistik, PT Produktionstechnik, RO Robotics and Automation, WD Wirtschaftsinformatik/Digital Business. Marketing und Nachhaltigkeit werden im Katalogtext im Betriebswirtschaft-Kontext beschrieben und sind keine eigenen Profile.
+
+## Prüfungsarten im AKIB-Katalog
+
+- LK: lehrveranstaltungsbegleitend durch Klausur (z. B. LK 90 = 90 Minuten)
+- LKBK: kombinierte Prüfung mit abschließender Klausur (z. B. LKBK 60)
+- LA: lehrveranstaltungsbegleitend durch praktische Arbeit
+- PA: lehrveranstaltungsübergreifend durch praktische Arbeit
+- PK: lehrveranstaltungsübergreifend durch Klausur
+
+## Sprecher-Termine / Studienorganisation
+
+- 21.09.2026: Studienstart Heilbronn (Immatrikulation, Anmeldung, Multi-Authentifikation, Prüfungsanrechnung)
+- 30.09.2026: Besprechung mit Prof. Windberger – offen blieben u. a.: Entscheidung zur Prüfungswiederholung mit semesterbegleitenden Leistungen, Profil Wirtschaftsinformatik (Modul nicht angeboten, nur ca. 15 statt 27,5 ECTS erreichbar), nicht belegbares Proseminar, Stundenplankollisionen bei Wahlfächern, Ergänzung von Semesterempfehlungen/Voraussetzungen im Katalog
+- 16.12.2026: jüngste Aufzeichnung liegt vor, Transkript wird noch verarbeitet; Zusammenfassung folgt auf der Website
+
+## Quellen und Hinweise
+
+- Modulhandbuch Studiengang Angewandte Künstliche Intelligenz, Fakultät Informatik, Hochschule Heilbronn, Erstellungsdatum 09.03.2026 (maßgeblich für alle Modul- und Prüfungsangaben; diese Seite ersetzt weder Modulhandbuch noch SPO)
+- Katalog-Widersprüche, die auf der Website offen markiert sind: ECTS-Zahl des Anwendungsprofils (Modultext 20 ECTS vs. 10 nachgewiesene ECTS), Prüfungsdauer AKIB11, Nummerierung AK12 vs. AKIB13 in der Curriculum-Grafik
