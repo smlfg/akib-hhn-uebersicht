@@ -4,7 +4,7 @@ Korrekturen und Ergänzungen zur Studiengang-Übersicht sind willkommen.
 
 ## Regeln
 
-- Jede fachliche Aussage braucht eine Quelle (Modulhandbuch mit Seite/Ausgabe, amtliche Hochschulseite oder Besprechungsnotiz). Keine Fakten erfinden.
+- Jede fachliche Aussage braucht eine Quelle (Modulhandbuch mit Seite/Ausgabe oder amtliche Hochschulseite). Keine Fakten erfinden.
 - Änderungen klein und einzeln beschreiben (ein Modul, ein Termin oder ein Abschnitt pro Beitrag).
 - Widersprüche im Katalog nicht „glätten“: als offen markieren und die Stelle benennen.
 - Keine privaten Daten veröffentlichen (keine Noten, Tokens, internen Pfade oder nicht-öffentlichen Aufzeichnungs-IDs).

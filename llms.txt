@@ -1,6 +1,6 @@
 # AKIB – Bachelor Angewandte Künstliche Intelligenz an der Hochschule Heilbronn (HHN)
 
-> Kompakte, quellenbasierte Übersicht zum B.Sc.-Studiengang Angewandte Künstliche Intelligenz (AKIB) an der Hochschule Heilbronn: Module, ECTS, Prüfungsarten, Semesterplan, Anwendungsprofile, Studiengangverantwortlicher und Sprecher-Termine des Semesters. Die vollständige Seite: https://smlfg.github.io/akib-hhn-uebersicht/
+> Kompakte, quellenbasierte Übersicht zum B.Sc.-Studiengang Angewandte Künstliche Intelligenz (AKIB) an der Hochschule Heilbronn: Module, ECTS, Prüfungsarten, Semesterplan, Anwendungsprofile und Studiengangverantwortlicher. Die vollständige Seite: https://smlfg.github.io/akib-hhn-uebersicht/
 
 ## Kernfakten
 
@@ -49,11 +49,11 @@ Vertiefung in einem Anwendungsgebiet der KI. Profile laut Modulhandbuch: AU Auto
 - PA: lehrveranstaltungsübergreifend durch praktische Arbeit
 - PK: lehrveranstaltungsübergreifend durch Klausur
 
-## Sprecher-Termine / Studienorganisation
+## Allgemeine Hinweise zum Studium
 
-- 21.09.2026: Studienstart Heilbronn (Immatrikulation, Anmeldung, Multi-Authentifikation, Prüfungsanrechnung)
-- 30.09.2026: Besprechung mit Prof. Windberger – offen blieben u. a.: Entscheidung zur Prüfungswiederholung mit semesterbegleitenden Leistungen, Profil Wirtschaftsinformatik (Modul nicht angeboten, nur ca. 15 statt 27,5 ECTS erreichbar), nicht belegbares Proseminar, Stundenplankollisionen bei Wahlfächern, Ergänzung von Semesterempfehlungen/Voraussetzungen im Katalog
-- 16.12.2026: jüngste Aufzeichnung liegt vor, Transkript wird noch verarbeitet; Zusammenfassung folgt auf der Website
+- Modulhandbuch ≠ Stundenplan: Das Modulhandbuch beschreibt Inhalte, Voraussetzungen und Prüfungsformen; der Stundenplan zeigt die tatsächlichen Termine eines Semesters. Vor der Wahl von Wahlfächern/Anwendungsprofilen beides vergleichen und Voraussetzungen im Modul prüfen
+- Ob eine Wiederholungsprüfung wie die Erstprüfung angeboten wird, hängt von Prüfungsform und SPO ab – im Zweifel beim Prüfungsausschuss klären
+- Verbindlich sind Modulhandbuch und Studien- und Prüfungsordnung (SPO) der Hochschule Heilbronn
 
 ## Quellen und Hinweise
 
