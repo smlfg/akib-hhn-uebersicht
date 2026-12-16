@@ -55,6 +55,17 @@ Vertiefung in einem Anwendungsgebiet der KI. Profile laut Modulhandbuch: AU Auto
 - Ob eine Wiederholungsprüfung wie die Erstprüfung angeboten wird, hängt von Prüfungsform und SPO ab – im Zweifel beim Prüfungsausschuss klären
 - Verbindlich sind Modulhandbuch und Studien- und Prüfungsordnung (SPO) der Hochschule Heilbronn
 
+## Offizielle Links der Hochschule Heilbronn
+
+- Studiengang AKIB (Bachelor): https://www.hs-heilbronn.de/de/angewandte-kuenstliche-intelligenz-bachelor
+- Modulhandbuch AKIB (amtliche Fassung Okt. 2026): https://cdn.hs-heilbronn.de/51e44d1585759e14/37aae03ab428/AKIB_Modulhandbuch_2026_10.pdf
+- Anhang Anwendungsprofile/Wahlpflichtfächer (Okt. 2026): https://cdn.hs-heilbronn.de/25358eaaadd79243/cb2ac183c7d9/Modulhandbuch-Anhang-mit-Anwendungsprofile_Wahlpflichtfaecher_2026_10.pdf
+- Studienverlaufsplan/Curriculum: https://cdn.hs-heilbronn.de/3c91353c34901794/77865b23f6e7/AKIB_Curriculum.pdf
+- SPO Besonderer Teil (AKI) und Allgemeiner Teil (Bachelor): über die offizielle Studiengangseite unter „Studienverlauf und Dokumente“ verlinkt
+- Bewerbung Bachelor: https://www.hs-heilbronn.de/de/bewerbung-bachelor
+- Auswahlverfahren AKIB: https://www.hs-heilbronn.de/de/auswahlverfahren-akib
+- ILIAS-Login: https://ilias.hs-heilbronn.de/
+
 ## Quellen und Hinweise
 
 - Modulhandbuch Studiengang Angewandte Künstliche Intelligenz, Fakultät Informatik, Hochschule Heilbronn, Erstellungsdatum 09.03.2026 (maßgeblich für alle Modul- und Prüfungsangaben; diese Seite ersetzt weder Modulhandbuch noch SPO)

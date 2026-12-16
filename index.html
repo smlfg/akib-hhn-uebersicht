@@ -132,16 +132,33 @@
   .facts .fact:nth-child(2){ background:#e7f3ee; }
   .facts .fact:nth-child(3){ background:#efeaf6; }
   .facts .fact:nth-child(4){ background:#fbf0da; }
-  @media print { body { font-size:11pt; } details { break-inside:avoid; } }
+  a { color:#14406b; text-underline-offset:2px; }
+  a:hover { color:#0d2c4a; }
+  .jumpnav { display:flex; flex-wrap:wrap; gap:.45rem; margin:1rem 0 1.4rem; }
+  .jumpnav a { border:1px solid var(--line); border-radius:999px; padding:.25rem .75rem; text-decoration:none; background:#fff; font-size:.92rem; }
+  .jumpnav a:hover { background:var(--soft); }
+  .linkgroups { display:grid; grid-template-columns:repeat(auto-fit,minmax(240px,1fr)); gap:1rem; }
+  .linkgroups .box ul { margin-bottom:0; }
+  @media print { body { font-size:11pt; } details { break-inside:avoid; } a { color:inherit; } }
 </style>
 </head>
 <body>
 <main>
 
 <h1>Angewandte Künstliche Intelligenz (AKIB) an der HHN</h1>
-<p class="sub">Bachelor of Science (B.Sc.) · Fakultät Informatik · Hochschule Heilbronn<br>
-Studiengangverantwortlicher laut Modulhandbuch: Prof. Dr. Alexander Windberger<br>
+<p class="sub">Bachelor of Science (B.Sc.) · Fakultät Informatik · <a href="https://www.hs-heilbronn.de/de/angewandte-kuenstliche-intelligenz-bachelor" target="_blank" rel="noopener">Hochschule Heilbronn (offizielle Studiengangseite)</a><br>
+Studiengangverantwortlicher laut Modulhandbuch: <a href="https://www.hs-heilbronn.de/de/alexander.windberger" target="_blank" rel="noopener">Prof. Dr. Alexander Windberger</a><br>
 Stand dieser Seite: Modulhandbuch vom 09.03.2026 · aktualisiert am 16.12.2026</p>
+
+<nav class="jumpnav" aria-label="In dieser Übersicht springen">
+  <a href="#sem1">Semester 1</a>
+  <a href="#sem2">Semester 2</a>
+  <a href="#sem3-7">Semester 3–7</a>
+  <a href="#profile">Anwendungsprofile</a>
+  <a href="#faq">FAQ</a>
+  <a href="#glossar">Glossar</a>
+  <a href="#links">Weiterführende Links</a>
+</nav>
 
 <div class="facts">
   <div class="fact"><b>7 Semester</b><span>Grundstudium (1–2) und Hauptstudium (3–7)</span></div>
@@ -150,7 +167,7 @@ Stand dieser Seite: Modulhandbuch vom 09.03.2026 · aktualisiert am 16.12.2026</
   <div class="fact"><b>6 Säulen</b><span>Mathematik/Methoden · Softwareentwicklung · Informatik · KI-Kern · Gesellschaft · Anwendung</span></div>
 </div>
 
-<p>Der Studiengang verbindet Mathematik und Informatik mit vertieften Kenntnissen der Künstlichen Intelligenz, einer Vertiefung in einem Anwendungsgebiet (Anwendungsprofil) und gesellschaftswissenschaftlichen Themen wie Ethik und Recht. Der Abschluss qualifiziert für den Berufseinstieg in der Industrie und für ein Masterstudium. <span class="muted">(Modulhandbuch, S. 3)</span></p>
+<p>Der Studiengang verbindet Mathematik und Informatik mit vertieften Kenntnissen der Künstlichen Intelligenz, einer Vertiefung in einem Anwendungsgebiet (Anwendungsprofil) und gesellschaftswissenschaftlichen Themen wie Ethik und Recht. Der Abschluss qualifiziert für den Berufseinstieg in der Industrie und für ein Masterstudium. <span class="muted">(<a href="https://cdn.hs-heilbronn.de/51e44d1585759e14/37aae03ab428/AKIB_Modulhandbuch_2026_10.pdf" target="_blank" rel="noopener">Modulhandbuch</a>, S. 3)</span></p>
 
 <h2 class="group g-grey">So liest man den Katalog</h2>
 <p>Im Modulhandbuch stehen je Modul: Nummer, Semester, SWS (Semesterwochenstunden = Stunden pro Woche im Semester), ECTS und die Prüfungsart. Die Kürzel bedeuten:</p>
@@ -162,10 +179,10 @@ Stand dieser Seite: Modulhandbuch vom 09.03.2026 · aktualisiert am 16.12.2026</
   <tr><td><b>PA</b></td><td>Lehrveranstaltungsübergreifend durch praktische Arbeit (Modul aus zwei Veranstaltungen)</td><td>Arbeitstechniken + Projektmanagement (AKIB5)</td></tr>
   <tr><td><b>PK 90</b></td><td>Lehrveranstaltungsübergreifend durch Klausur, 90 Minuten (gemeinsame Prüfung für beide Veranstaltungen)</td><td>Recht in der IT + IT-Sicherheit (AKIB11)</td></tr>
 </table>
-<p class="muted">Quelle: Abkürzungsverzeichnis im Modulhandbuch, S. 5. Die genauen Bedingungen (z.&nbsp;B. „mindestens vier von fünf MC-Tests“) stehen beim jeweiligen Modul.</p>
+<p class="muted">Quelle: Abkürzungsverzeichnis im <a href="https://cdn.hs-heilbronn.de/51e44d1585759e14/37aae03ab428/AKIB_Modulhandbuch_2026_10.pdf" target="_blank" rel="noopener">Modulhandbuch</a>, S. 5. Die genauen Bedingungen (z.&nbsp;B. „mindestens vier von fünf MC-Tests“) stehen beim jeweiligen Modul.</p>
 <div class="box"><b>Modulhandbuch ≠ Stundenplan.</b> Das Modulhandbuch beschreibt Inhalte, Voraussetzungen und Prüfungsformen; der Stundenplan zeigt, welche Veranstaltungen in einem Semester tatsächlich stattfinden und wann. Vor der Wahl eines Wahlfachs oder Anwendungsprofils beides vergleichen und die Voraussetzungen im Modul prüfen (manche Fächer setzen z.&nbsp;B. Mathematik- oder Programmierkenntnisse voraus). Ob eine Wiederholungsprüfung wie die Erstprüfung angeboten wird, hängt von Prüfungsform und SPO ab – im Zweifel beim Prüfungsausschuss klären.</div>
 
-<details class="tile g-blue" open>
+<details class="tile g-blue" id="sem1" open>
   <summary>Semester 1 – Wintersemester · 30 ECTS · Mathematik, KI-Programmierung, Informatik, KI-Einführung, Arbeitstechniken/Projektmanagement, BWL</summary>
 <table class="t-blue">
   <tr><th>Modul</th><th>Veranstaltung</th><th class="num">ECTS</th><th>Prüfung</th><th>Verantwortlich</th></tr>
@@ -179,7 +196,7 @@ Stand dieser Seite: Modulhandbuch vom 09.03.2026 · aktualisiert am 16.12.2026</
 <p><b>Kurz erklärt:</b> Semester 1 legt das Fundament – Mathematik und Informatik als Basis, Python-Programmierung als Werkzeug, KI-Einführung als Orientierung, dazu wissenschaftliches Arbeiten, Projektorganisation und BWL/Marketing als Anwendungskontext.</p>
 </details>
 
-<details class="tile g-teal">
+<details class="tile g-teal" id="sem2">
   <summary>Semester 2 – Sommersemester · 30 ECTS · Stochastik, vertiefte Programmierung, Algorithmen, KI-Grundlagen, Recht/IT-Sicherheit, Technik</summary>
 <table class="t-teal">
   <tr><th>Modul</th><th>Veranstaltung</th><th class="num">ECTS</th><th>Prüfung</th></tr>
@@ -194,7 +211,7 @@ Stand dieser Seite: Modulhandbuch vom 09.03.2026 · aktualisiert am 16.12.2026</
 <p><b>Kurz erklärt:</b> Semester 2 vertieft die Grundlagen: Stochastik nach der Mathematik, fortgeschrittene Programmierung, Algorithmik, KI-Grundlagen im engeren Sinn – plus Recht, IT-Sicherheit und Technik als Rahmen, in dem KI-Systeme laufen.</p>
 </details>
 
-<h2 class="group g-violet">Semester 3–7 im Überblick (Hauptstudium)</h2>
+<h2 class="group g-violet" id="sem3-7">Semester 3–7 im Überblick (Hauptstudium)</h2>
 <details class="tile g-violet">
   <summary>Semester 3 · Wintersemester · Applied Data Science, Softwaretechnik, Datenbanken, Maschinelles Lernen, Ethik + Anwendungsprofil (Teil 1)</summary>
   <ul>
@@ -246,7 +263,7 @@ Stand dieser Seite: Modulhandbuch vom 09.03.2026 · aktualisiert am 16.12.2026</
   <li>Zum Anwendungsprofil nennt der Modultext 20 ECTS über 2 Semester und verlangt zugleich den Nachweis von Lehrveranstaltungen im Umfang von 10 ECTS aus dem Anhangs-Angebot; die Grafik zeigt AP1 (Sem. 3–4) und AP2 (Sem. 6–7). Die Semesterzuordnung von AP/WF steht nur in der Grafik. Vor der Wahl in der Studienberatung bzw. beim Studiengangverantwortlichen klären, welche ECTS-Zahl für den eigenen Abschluss gilt.</li>
 </ul></div>
 
-<h3 class="group g-amber">Anwendungsprofile (Vertiefung)</h3>
+<h3 class="group g-amber" id="profile">Anwendungsprofile (Vertiefung)</h3>
 <p>Ab dem Hauptstudium vertieft ein <b>Anwendungsprofil</b> ein Anwendungsgebiet. Die Wahl erfolgt aus dem Angebot im Anhang zum Modulhandbuch (Tabelle A) – <b>vor der Wahl unbedingt die Voraussetzungen der einzelnen Veranstaltungen im Modulhandbuch prüfen</b> (z.&nbsp;B. benötigte Mathematik-, Programmier- oder Softwarekenntnisse). Zur ECTS-Zahl des Moduls AP siehe den Warnhinweis oben: Katalogtext und Grafik sind dort nicht deckungsgleich.</p>
 <table class="t-amber">
   <tr><th>Kürzel</th><th>Profil</th><th>Worum es geht (Katalogtext, S. 3–4)</th></tr>
@@ -260,7 +277,7 @@ Stand dieser Seite: Modulhandbuch vom 09.03.2026 · aktualisiert am 16.12.2026</
 </table>
 <p class="muted">Marketing und Nachhaltigkeit beschreibt der Katalogtext (S. 3–4) innerhalb des Betriebswirtschaft-Kontexts – sie sind keine eigenen Anwendungsprofile mit Kürzel.</p>
 
-<h2 class="group g-grey">Häufige Fragen zum AKIB-Studium (FAQ)</h2>
+<h2 class="group g-grey" id="faq">Häufige Fragen zum AKIB-Studium (FAQ)</h2>
 
 <h3>1. Was ist AKIB und für wen ist der Studiengang geeignet?</h3>
 <p>AKIB ist der Bachelorstudiengang „Angewandte Künstliche Intelligenz“ an der Fakultät Informatik der Hochschule Heilbronn (HHN). Laut Katalog verbindet er Grundlagen in Mathematik und Informatik mit vertieften KI-Kenntnissen, Domänenkompetenz in mindestens einem Anwendungsgebiet sowie gesellschaftswissenschaftlicher Einordnung in Ethik und Recht. Er richtet sich damit an Studieninteressierte, die ein breites interdisziplinäres Wissen anstreben; für Semester 1 nennt der Katalog keine besonderen Teilnahmevoraussetzungen, und der Abschluss qualifiziert für den Berufseinstieg in der Industrie sowie für ein Masterstudium.</p>
@@ -275,7 +292,7 @@ Stand dieser Seite: Modulhandbuch vom 09.03.2026 · aktualisiert am 16.12.2026</
 <p>In Semester 1 stehen Mathematik, Grundlagen der KI-Programmierung mit Python, Grundlagen der Informatik, KI-Einführung, Arbeitstechniken und Projektmanagement sowie Grundlagen der BWL auf dem Programm. In Semester 2 folgen Stochastik, weiterführende KI-Programmierung, Algorithmen und Datenstrukturen, Grundlagen der KI, Recht in der IT und IT-Sicherheit sowie Grundlagen der Technik. Jedes der beiden Semester umfasst 30 ECTS.</p>
 
 <h3>5. Welche Mathematik-Vorkenntnisse brauche ich?</h3>
-<p>Für die Teilnahme in Semester 1 nennt der Katalog keine besonderen Mathematik-Voraussetzungen; ein Mathematik-Brückenkurs wird bei entsprechendem Vorwissen empfohlen. Stochastik in Semester 2 setzt nach der Empfehlung des Katalogs Mathematik aus Semester 1 voraus, und Grundlagen der Technik setzt einen bestandenen Mathematik-Grundlagentest voraus.</p>
+<p>Für die Teilnahme in Semester 1 nennt der Katalog keine besonderen Mathematik-Voraussetzungen; ein <a href="https://www.hs-heilbronn.de/de/mathebrueckenkurs" target="_blank" rel="noopener">Mathematik-Brückenkurs</a> wird bei entsprechendem Vorwissen empfohlen. Stochastik in Semester 2 setzt nach der Empfehlung des Katalogs Mathematik aus Semester 1 voraus, und Grundlagen der Technik setzt einen bestandenen Mathematik-Grundlagentest voraus.</p>
 
 <h3>6. Welche Programmierkenntnisse in Python oder Java werden vorausgesetzt?</h3>
 <p>Der Pflichtbereich startet in Semester 1 mit Grundlagen der KI-Programmierung in Python und führt in Semester 2 die weiterführende KI-Programmierung fort; für Semester 1 nennt der Katalog keine besonderen Vorkenntnisse. Java wird in den genannten Pflichtmodulen nicht aufgeführt. Das steht im Modulhandbuch nicht pauschal — ob und wo Java oder andere Sprachen vorkommen, solltest du im aktuellen Modulhandbuch prüfen.</p>
@@ -293,7 +310,7 @@ Stand dieser Seite: Modulhandbuch vom 09.03.2026 · aktualisiert am 16.12.2026</
 <p>Wahlpflichtfächer sind im Studienaufbau für Semester 6 und 7 vorgesehen. Das steht im Modulhandbuch nicht pauschal — wie viele Wahlpflichtfächer belegt werden müssen, welche Fächer zur Wahl stehen und welche Voraussetzungen gelten, musst du im aktuellen Modulhandbuch und in der SPO prüfen.</p>
 
 <h3>11. Was gilt: Stundenplan, Modulhandbuch oder SPO – und wo finde ich verbindliche Infos?</h3>
-<p>Der Stundenplan zeigt die Termine, während das Modulhandbuch Inhalte und Voraussetzungen beschreibt. Verbindlich sind das Modulhandbuch und die SPO der Hochschule Heilbronn; dort findest du die maßgeblichen Informationen.</p>
+<p>Der Stundenplan zeigt die Termine, während das Modulhandbuch Inhalte und Voraussetzungen beschreibt. Verbindlich sind das <a href="https://cdn.hs-heilbronn.de/51e44d1585759e14/37aae03ab428/AKIB_Modulhandbuch_2026_10.pdf" target="_blank" rel="noopener">Modulhandbuch</a> und die <a href="https://cdn.hs-heilbronn.de/b2f3e10ad72dcf6d/b5e7aa4d0aa6/VORLAEUFIG_SPO1_BSc_AKI_2024-03-04.pdf" target="_blank" rel="noopener">SPO</a> der Hochschule Heilbronn; dort findest du die maßgeblichen Informationen.</p>
 
 <h3>12. Wie ist die Bachelorarbeit aufgebaut?</h3>
 <p>In Semester 7 sind für Bachelor-Thesis und Kolloquium 20 ECTS vorgesehen: 12 ECTS für die Thesis, 3 ECTS für das Kolloquium und 5 ECTS für Studium Generale. Weitere Einzelheiten zum Ablauf stehen im Modulhandbuch nicht pauschal — dazu sind die verbindlichen Regelungen in Modulhandbuch und SPO zu prüfen.</p>
@@ -301,18 +318,65 @@ Stand dieser Seite: Modulhandbuch vom 09.03.2026 · aktualisiert am 16.12.2026</
 <h3>13. Welche Berufsperspektiven und Mastermöglichkeiten gibt es?</h3>
 <p>Der Katalog nennt als Perspektive den Berufseinstieg in der Industrie und die Qualifikation für ein Masterstudium. Konkrete Berufsbilder oder einzelne Masterstudiengänge stehen im Modulhandbuch nicht pauschal — dazu sind die Angaben der Hochschule heranzuziehen.</p>
 
-<h2 class="group g-grey">Glossar</h2>
+<h2 class="group g-grey" id="glossar">Glossar</h2>
 <table class="t-grey">
   <tr><th>Begriff</th><th>Erklärung</th></tr>
   <tr><td>ECTS</td><td>Leistungspunkte; 1 ECTS ≈ 30 Stunden Arbeitsaufwand (Kontakt + Selbststudium)</td></tr>
   <tr><td>SWS</td><td>Semesterwochenstunden einer Veranstaltung</td></tr>
-  <tr><td>SPO</td><td>Studien- und Prüfungsordnung – die verbindlichen Regeln des Studiengangs</td></tr>
-  <tr><td>AP / WF</td><td>Anwendungsprofil (Vertiefungsmodul) / Wahlpflichtfach</td></tr>
+  <tr><td><a href="https://cdn.hs-heilbronn.de/b2f3e10ad72dcf6d/b5e7aa4d0aa6/VORLAEUFIG_SPO1_BSc_AKI_2024-03-04.pdf" target="_blank" rel="noopener">SPO</a></td><td>Studien- und Prüfungsordnung – die verbindlichen Regeln des Studiengangs</td></tr>
+  <tr><td>AP / WF</td><td><a href="#profile">Anwendungsprofil</a> (Vertiefungsmodul) / Wahlpflichtfach</td></tr>
   <tr><td>Grundstudium / Hauptstudium</td><td>Semester 1–2 (Grundlagen) / Semester 3–7 (Vertiefung, Praxissemester, Bachelorarbeit)</td></tr>
 </table>
 
+<h2 class="group g-grey" id="links">Weiterführende Links</h2>
+<p>Alle Links führen zu offiziellen Seiten und Dokumenten der Hochschule Heilbronn (extern, neuer Tab).</p>
+<div class="warn"><b>Stand-Hinweis:</b> Diese Übersicht wurde mit dem Modulhandbuch vom 09.03.2026 erstellt. Verlinkt ist die amtliche Fassung vom Oktober 2026 auf der offiziellen Studiengangseite – sie kann neuere Änderungen enthalten. Maßgeblich ist immer die aktuelle amtliche Fassung.</div>
+<div class="linkgroups">
+<div class="box">
+<h3>Offizielle Seiten zum Studiengang</h3>
+<ul>
+  <li><a href="https://www.hs-heilbronn.de/de/angewandte-kuenstliche-intelligenz-bachelor" target="_blank" rel="noopener">Studiengang AKIB – Bachelor (HHN)</a></li>
+  <li><a href="https://www.hs-heilbronn.de/de/team-angewandte-kuenstliche-intelligenz" target="_blank" rel="noopener">Team des Studiengangs</a></li>
+  <li><a href="https://www.hs-heilbronn.de/de/alexander.windberger" target="_blank" rel="noopener">Prof. Dr. Alexander Windberger (Studiengangleiter)</a></li>
+  <li><a href="https://www.hs-heilbronn.de/de/saai" target="_blank" rel="noopener">School of Applied Artificial Intelligence (SAAI)</a></li>
+  <li><a href="https://www.hs-heilbronn.de/de/fakultaet-it" target="_blank" rel="noopener">Fakultät Informatik</a></li>
+  <li><a href="https://www.hs-heilbronn.de/de/gut-zu-wissen-ai" target="_blank" rel="noopener">Gut zu wissen: Infos rund um den AKI-Studiengang</a></li>
+</ul>
+</div>
+<div class="box">
+<h3>Amtliche Dokumente (PDF)</h3>
+<ul>
+  <li><a href="https://cdn.hs-heilbronn.de/51e44d1585759e14/37aae03ab428/AKIB_Modulhandbuch_2026_10.pdf" target="_blank" rel="noopener">Modulhandbuch AKIB (Fassung Okt. 2026)</a></li>
+  <li><a href="https://cdn.hs-heilbronn.de/25358eaaadd79243/cb2ac183c7d9/Modulhandbuch-Anhang-mit-Anwendungsprofile_Wahlpflichtfaecher_2026_10.pdf" target="_blank" rel="noopener">Anhang: Anwendungsprofile &amp; Wahlpflichtfächer (Okt. 2026)</a></li>
+  <li><a href="https://cdn.hs-heilbronn.de/3c91353c34901794/77865b23f6e7/AKIB_Curriculum.pdf" target="_blank" rel="noopener">Studienverlaufsplan / Curriculum</a></li>
+  <li><a href="https://cdn.hs-heilbronn.de/b2f3e10ad72dcf6d/b5e7aa4d0aa6/VORLAEUFIG_SPO1_BSc_AKI_2024-03-04.pdf" target="_blank" rel="noopener">Studien- und Prüfungsordnung – Besonderer Teil (AKI)</a></li>
+  <li><a href="https://cdn.hs-heilbronn.de/155120ff655b8c72/06a5a88b5645/SPO-AT-BA-7sem_SenEnt_2022-07-22_bf_reAend_19.09.2022_U.pdf" target="_blank" rel="noopener">Studien- und Prüfungsordnung – Allgemeiner Teil (Bachelor, 7 Semester)</a></li>
+  <li><a href="https://cdn.hs-heilbronn.de/82b2ccc4121c6cb1/7f20fb960b56/HHN_Factsheet_AKIB_05_24.pdf" target="_blank" rel="noopener">Factsheet AKIB (Steckbrief, 210 Credits)</a></li>
+</ul>
+</div>
+<div class="box">
+<h3>Bewerbung, Zulassung &amp; Studienstart</h3>
+<ul>
+  <li><a href="https://www.hs-heilbronn.de/de/bewerbung-bachelor" target="_blank" rel="noopener">Bewerbung für Bachelorstudiengänge</a></li>
+  <li><a href="https://www.hs-heilbronn.de/de/auswahlverfahren-akib" target="_blank" rel="noopener">Auswahlverfahren AKIB</a></li>
+  <li><a href="https://www.hs-heilbronn.de/de/zulassung" target="_blank" rel="noopener">Zulassungssatzungen</a></li>
+  <li><a href="https://www.hs-heilbronn.de/de/infos-erstsemester-it" target="_blank" rel="noopener">Infos für Erstsemester (IT)</a></li>
+  <li><a href="https://www.hs-heilbronn.de/de/mathebrueckenkurs" target="_blank" rel="noopener">Mathe-Brückenkurs</a></li>
+  <li><a href="https://cdn.hs-heilbronn.de/7a3921a0db0d47d4/a93e71f4e189/Mathe_Einstufungstest_2026.pdf" target="_blank" rel="noopener">Mathe-Einstufungstest (Aufgaben)</a> · <a href="https://cdn.hs-heilbronn.de/907443f29f2c6698/69afcaa2b617/Mathe_Einstufungstest_2026_Loesungen.pdf" target="_blank" rel="noopener">Lösungen</a></li>
+  <li><a href="https://www.hs-heilbronn.de/de/semesterterminplan" target="_blank" rel="noopener">Semesterterminplan der HHN</a></li>
+</ul>
+</div>
+<div class="box">
+<h3>Für eingeschriebene Studierende</h3>
+<ul>
+  <li><a href="https://ilias.hs-heilbronn.de/" target="_blank" rel="noopener">ILIAS der Hochschule Heilbronn (Login)</a></li>
+</ul>
+<p class="muted">Kursmaterialien liegen in den jeweiligen ILIAS-Kursen des Semesters.</p>
+</div>
+</div>
+
 <footer>
-<p><b>Quellen.</b> Modulhandbuch „Studiengang Angewandte Künstliche Intelligenz“, Fakultät Informatik, HHN, Erstellungsdatum 09.03.2026 (301 Seiten; Studiengangverantwortlicher Prof. Dr. Alexander Windberger; Einführung 01.09.2024). Säulen- und Semesterübersicht: AKIB_Curriculum. Anwendungsprofil-Katalog: Anhang zum Modulhandbuch (27.05.2026, Tabelle A) – Details zu einzelnen Wahlfächern stehen dort und im Modulhandbuch.</p>
+<p><b>Quellen.</b> Modulhandbuch „Studiengang Angewandte Künstliche Intelligenz“, Fakultät Informatik, HHN, Erstellungsdatum 09.03.2026 (301 Seiten; Studiengangverantwortlicher Prof. Dr. Alexander Windberger; Einführung 01.09.2024). Säulen- und Semesterübersicht: AKIB_Curriculum. Anwendungsprofil-Katalog: Anhang zum Modulhandbuch (27.05.2026, Tabelle A) – Details zu einzelnen Wahlfächern stehen dort und im Modulhandbuch. Die aktuell amtlichen Fassungen (Modulhandbuch und Anhang, Oktober 2026) sind unter <a href="#links">„Weiterführende Links“</a> verlinkt.</p>
 <p>Diese Seite fasst die Quellen allgemeinverständlich zusammen und ersetzt weder Modulhandbuch noch SPO. Maßgeblich sind die amtlichen Dokumente der Hochschule; der Katalog kann sich ändern.</p>
 </footer>
 

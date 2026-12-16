@@ -11,6 +11,7 @@ Allgemeine Informationsseite zum **Bachelorstudiengang Angewandte Künstliche In
 - Anwendungsprofile AU, BW, GE, LO, PT, RO und WD
 - Jedes Semester als eigene, aufklappbare Kachel (blass farblich gruppiert)
 - FAQ mit 13 Fragen zum Studiengang
+- Sprungmarken-Navigation und „Weiterführende Links“ zu den offiziellen HHN-Seiten/-Dokumenten (Studiengangseite, Modulhandbuch, Anhang Anwendungsprofile, SPO, Curriculum, Bewerbung, ILIAS)
 
 ## Lokal ansehen
 
