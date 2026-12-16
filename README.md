@@ -33,3 +33,11 @@ Die Seite fasst die Quellen allgemeinverständlich zusammen und ersetzt weder Mo
 ## Mitmachen / Korrekturen
 
 Siehe [CONTRIBUTING.md](CONTRIBUTING.md). Fehler in Moduldaten bitte mit Quelle (Modulhandbuch-Seite) melden.
+
+## Erstellt von
+
+Diese Seite wurde erstellt von **Samuel Fleig**.
+
+- Persönliche Website: [samuelfleig.com](https://samuelfleig.com)
+- GitHub: [github.com/smlfg](https://github.com/smlfg)
+- Projektseite: [agentfähig.de](https://xn--agentfhig-02a.de)
